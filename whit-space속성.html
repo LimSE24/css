@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>white-space속성</title>
+  <style>
+    div{
+      width:1000px; /*자식입장에서 넓이만큼만 허용된 공간이 되므로 줄바꿈 됨*/
+      border: 10px solid red;
+      margin:20px auto;
+      white-space: nowrap;
+      overflow:hidden; /*부모요소보다 자식요소의 컨텐츠가 커지면 가려줌*/
+      text-overflow: ellipsis; /*텍스트가 넘치면 ...으로 표시됨*/
+      /* overfloww:auto = 내용이 넘치면 스크롤바 제공 */
+    }
+  </style>
+</head>
+<body>
+  <div>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ad facilis, harum dolorem obcaecati recusandae sed asperiores, nobis laborum laudantium omnis autem dolorum perspiciatis at reprehenderit ducimus, consectetur similique nisi architecto?</div>
+</body>
+</html>

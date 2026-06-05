@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>animation연습</title>
+  <style>
+    *{margin:0; padding:0; box-sizing: border-box;}
+
+    .bg{
+      width:800px;
+      height:300px;
+      background-color: #41c4b2;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: auto;
+    }
+
+    .bg>.txt{
+      width:140px;
+      color:#fff;
+      text-align: left;
+      margin-right:90px;
+      text-align: justify; /*글씨를 양쪽으로 꽉 차게 해주는 기능*/
+      word-break: break-all; /*단어 중간에서도 줄바꿈 되는 기능*/
+    }
+    .bg h1{
+      font-size: 19px;
+      font-weight: 400;
+      margin-bottom: 30px;
+    }
+    .bg p{
+      font-size: 10px;
+      margin-bottom: 30px;
+    }
+    .bg .button{
+      width:100%;
+      height:40px;
+      background-color: transparent;
+      border-color: #fff;
+      /* padding:10px 23px; */
+      font-size: 14px;
+      color: #fff;
+      border:2px solid #fff;
+      letter-spacing: 1px;
+    }
+    .bg>.img{
+      width: 380px;
+      height:300px;
+      position:relative;
+    }
+    .bg .space_man{
+      position: absolute;
+      top:46px;
+
+      animation: spaceman alternate 2s 2s infinite;
+    }
+    @keyframes spaceman {
+      100%{transform: translateY(20px);}
+    }
+    .bg .cloud{
+      position: absolute;
+      left:40px;
+      top:44px;
+    }
+    .bg .mars{
+      position: absolute;
+      left:368px;
+      top:48px;
+
+      animation: mars alternate 1s 1s infinite;
+    }
+    
+    @keyframes mars {
+      100%{transform: rotate(30deg);}
+    }
+    .txt>button:hover{
+      background-color: #fff;
+      color:#41c4b2;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <section class="bg">
+    <div class="img">
+      <img src="image/cloud.png" class="cloud" alt="cloud">
+      <img src="image/space_man.png" class="space_man" alt="space_man">
+      <img src="image/mars.png" class="mars" alt="mars">
+    </div>
+    <div class="txt">
+      <h1>Space Tourism</h1>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dicta aliquid doloribus sapiente temporibus magnam?</p>
+      <button class="button">READ MORE</button>
+    </div>
+  </section>
+</body>
+</html>

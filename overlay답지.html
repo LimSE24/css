@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{margin:0; padding:0;}
+    a{text-decoration: none;}
+    body{font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color:#fff;
+    line-height: 1.5;}
+
+  .container{
+    width:1060px;
+    margin:auto;
+    padding:0 10px;
+    display: flex;
+    justify-content: space-between;/*주축정렬*/
+    align-items: center;
+  }
+
+  .container>.box{
+    outline:1px solid red;
+    width:250px;
+    height:240px;
+    position: relative;
+    overflow:hidden; /*자식요소가 box영역 밖으로 넘어가면 가려짐*/
+  }
+
+  .box>.overlay{
+    background-color: rgba(0,0,0,0.8);
+    position: absolute;
+    inset: 0;
+    padding:30px 20px;
+  }
+  
+  .box:nth-child(1)>.overlay{
+    opacity: 0;
+    visibility: hidden;
+   /* 변환 효과 적용(애니메이션) all 생략 가능 그냥 transition:1s;라고 적으면 됨 */
+    transition: all 1s;
+  }
+
+  .box:nth-child(2)>.overlay{
+    transform:translateY(100%);
+    transition:0.5s;
+  }
+
+  .box:nth-child(2):hover>.overlay{/*2번쨰 box요소에 마우스를 올리면 원래 위치로 이동*/
+    transform:translateY(0);
+  }
+  .box:nth-child(3)>.overlay{
+    transform:scale(0) rotate(-720deg);
+    transition:0.5s;
+  }
+
+  .box:nth-child(3):hover>.overlay{/*2번쨰 box요소에 마우스를 올리면 원래 위치로 이동*/
+    transform:scale(1) rotate(0deg);
+  }
+  
+  .box:nth-child(4)>.overlay{
+    transform:scale(10);
+    opacity: 0;
+    transition:0.5s;
+  }
+
+  .box:nth-child(4):hover>.overlay{/*2번쨰 box요소에 마우스를 올리면 원래 위치로 이동*/
+    transform:scale(1);
+    opacity: 1;
+  }
+
+  .overlay>h2{
+    font-size: 24px;
+    margin-bottom:10px;
+  }
+
+  .overlay>p{
+    margin-bottom:20px;
+  }
+
+  .icon>a{
+    margin-right:5px;
+  }
+
+  .box:hover>.overlay{
+    opacity:1;
+    visibility: visible;
+  }
+  </style>
+</head>
+<body>
+  <section class="container">
+    <article class="box">
+      <img src="image/img1.png" alt="">
+      <div class="overlay">
+        <h2>Segment Title</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Id, pariatur. At, similique.</p>
+        <div class="icon">
+          <a href="#"><img src="image/facebook.png" alt=""></a>
+          <a href="#"><img src="image/instagram.png" alt=""></a>
+        </div>
+      </div>
+    </article>
+    <article class="box">
+      <img src="image/img2.png" alt="">
+      <div class="overlay">
+        <h2>Segment Title</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Id, pariatur. At, similique.</p>
+        <div class="icon">
+          <a href="#"><img src="image/facebook.png" alt=""></a>
+          <a href="#"><img src="image/instagram.png" alt=""></a>
+        </div>
+      </div>
+    </article>
+    <article class="box">
+      <img src="image/img3.png" alt="">
+      <div class="overlay">
+        <h2>Segment Title</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Id, pariatur. At, similique.</p>
+        <div class="icon">
+          <a href="#"><img src="image/facebook.png" alt=""></a>
+          <a href="#"><img src="image/instagram.png" alt=""></a>
+        </div>
+      </div>
+    </article>
+    <article class="box">
+      <img src="image/img4.png" alt="">
+      <div class="overlay">
+        <h2>Segment Title</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Id, pariatur. At, similique.</p>
+        <div class="icon">
+          <a href="#"><img src="image/facebook.png" alt=""></a>
+          <a href="#"><img src="image/instagram.png" alt=""></a>
+        </div>
+      </div>
+    </article>
+  </section>
+</body>
+</html>

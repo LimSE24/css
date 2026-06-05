@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오버레이 연습</title>
+  <style>
+    .page{
+      text-align: center;
+      justify-content: center;
+      margin:auto;
+      white-space: nowrap;
+    }
+
+    .header>h1{
+      font-size: 36px;
+    }
+
+    .header>p{
+      font-size: 14px;
+    }
+
+    .container{
+      display: flex;
+      gap:10px;
+      margin:auto;
+      justify-content: center;
+      text-align: center;
+    }
+    .container1, .container2, .container3, .container4{
+      width: 250px;
+      height: 240px;
+      margin: 10px;
+      position: relative
+    }
+
+    .container>img {
+      display: block;
+      width: 100%;
+    }
+
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.3);
+      position: absolute;
+      inset: 0;
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .overlay>h1 {
+      color: #fff;
+      font-size: 24px;
+    }
+
+    .overlay>p {
+      color: #fff;
+      font-size: 14px;
+    }
+
+    .container1:hover>.overlay, .container2:hover>.overlay, .container3:hover>.overlay, .container4:hover>.overlay {
+      display: flex;
+    }
+
+    .icons {
+      text-align: left;
+      padding: 20px;
+      width: 100%;
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <div class="header">
+      <h1>Title</h1>
+      <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.<br> Ad nam velit iste rem voluptatem debitis fugiat. Saepe corporis consequatur natus.</p>
+    </div>
+  </div>
+  <div class="container" alt="box">
+    <div class="container1">
+      <img src="image/img1.png" alt="여우">
+      <div class="overlay">
+        <h1>Lorem, ipsum.</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt exercitationem, quam velit minus!</p>
+        <div class="icons" alt="아이콘">
+          <img src="image/facebook.png" alt="페이스북">
+          <img src="image/instagram.png" alt="인스타그램">
+        </div>
+      </div>
+    </div>
+
+    <div class="container2">
+      <img src="image/img2.png" alt="고양이">
+      <div class="overlay">
+        <h1>Lorem, ipsum.</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt exercitationem, quam velit minus!</p>
+        <div class="icons" alt="아이콘">
+          <img src="image/facebook.png" alt="페이스북">
+          <img src="image/instagram.png" alt="인스타그램">
+        </div>
+      </div>
+    </div>
+
+    <div class="container3">
+      <img src="image/img3.png" alt="말">
+      <div class="overlay">
+        <h1>Lorem, ipsum.</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt exercitationem, quam velit minus!</p>
+        <div class="icons" alt="아이콘">
+          <img src="image/facebook.png" alt="페이스북">
+          <img src="image/instagram.png" alt="인스타그램">
+        </div>
+      </div>
+    </div>
+
+    <div class="container4">
+      <img src="image/img4.png" alt="강아지">
+      <div class="overlay">
+        <h1>Lorem, ipsum.</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt exercitationem, quam velit minus!</p>
+        <div class="icons" alt="아이콘">
+          <img src="image/facebook.png" alt="페이스북">
+          <img src="image/instagram.png" alt="인스타그램">
+        </div>
+      </div>
+    </div>
+  </div> <!--container div-->
+</body>
+
+</html>

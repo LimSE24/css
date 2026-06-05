@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>background예제</title>
+  <style>
+    *{
+      margin: 0;
+      padding:0;
+    }
+
+    .background-img{
+      width:100%;
+      min-width: 800px;
+      height:640px;
+      background-image: url(img/background-image.jpg);
+      background-size: cover;
+      background-position: center;
+      padding-top: 100px;
+      box-sizing: border-box;
+    }
+
+    .box{
+      width:540px;
+      height:240px;
+      background-color: rgba(255,255,255,0.4);
+      text-align: center;
+      border-radius: 40px;
+      font-family: "맑은 고딕", sans-serif;
+      margin: auto;
+      align-content: center;
+      color: #333;
+      line-height: 1.4;
+    }
+    .box>h1{
+      font-size: 42px;
+    }
+    .box>p{
+      font-size: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="background-img">
+    <div class="box">
+      <h1>전좌석 안전띠 착용,<br>옵션이 아닌 필수입니다.</h1><br>
+      <p>5년간 1,300명 안전띠 미착용으로 사망!</p>
+    </div>
+  </div>
+</body>
+</html>

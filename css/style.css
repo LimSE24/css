@@ -1,0 +1,11 @@
+p{color: orange!important;}
+
+p{color: hotpink;}
+
+/*다른 선택자인 경우*/
+#css{/*아이디 선택자*/
+  background-color:gray;
+  }
+.css{background-color:lightblue;
+}
+div{background-color:yellow}

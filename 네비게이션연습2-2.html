@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>네비연습2-2</title>
+  <style>
+    *{
+      margin:0px; padding:0px;
+    }
+    ul,li{
+      list-style: none;
+    }
+    a{
+      text-decoration: none; color:white;
+    }
+    body{
+      font-family: "맑은 고딕";
+    }
+    .clearfix::after{
+      content:"";
+      display:block;
+      clear:both;
+    }
+    .navbar{
+      background-color: #ff6600;
+      width:1280px;
+      height:40px;
+      margin:auto;
+      padding:0px, 45px;
+      box-sizing: border-box;
+    }
+    .navbar .logo{
+      float: left;
+      margin:0px;
+    }
+    .navbar .gnb{
+      float:right;
+      margin:10px;
+    }
+    .navbar .gnb li{
+      float:left;
+      margin-left:60px;
+    }
+    .navbar .gnb li a{
+      font-size: 14px;
+      font-weight: bold;
+    }
+    .banner{
+      width:1280px;
+      height:160px;
+      background-color: #ccc;
+      margin:auto;
+      padding:0px, 45px;
+      box-sizing: border-box;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar clearfix">
+    <h1 class="logo"><a href="#"><img src="img/img-logo-w.png"></a></h1>
+    <ul class="gnb">
+      <li><a href="#">ABOUT</a></li>
+      <li><a href="#">NEWS</a></li>
+      <li><a href="#">PORTFOLIO</a></li>
+      <li><a href="#">BOARD</a></li>
+      <li><a href="#">ALBUM</a></li>
+      <li><a href="#">CONTECT</a></li>
+    </ul>
+  </nav>
+  <nav class="banner"></nav>
+</body>
+</html>

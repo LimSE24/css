@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>네비연습2-2답지</title>
+  <style>
+    * {
+      margin: 0px; padding: 0px;
+    }
+    ul,li {
+      list-style: none;
+    }
+    a {
+      text-decoration: none;
+      color: white;
+    }
+    body {
+      font-family: "맑은 고딕";
+    }
+    .clearfix::after {
+      content: "";
+      display: block;
+      clear: both;
+    }
+    .navbar{
+      width:100%;
+      background-color: orangered;
+    }
+    .navbar>.container{
+      width:1080px;
+      margin:auto;
+      padding: 0 10px;
+    }
+    .logo{float:left;}
+    .logo img{display: block;} /*img요소의 display속성을 block으로 변경하면 img요소의 여백을 제거할 수 있다*/
+    .gnb{float:right;}
+    .gnb>li{
+      float:left;
+      margin-left:60px;
+    }
+    .gnb>li>a{
+      font-size: 14px;
+      font-weight: bold;
+      line-height: 40px;
+    }
+    /* 하이라이트 효과 */
+    .gnb>li>a:hover{
+      color: cornflowerblue;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="container clearfix">
+      <h1 class="logo"><a href="#"><img src="img/img-logo-w.png" alt="logo"></a></h1>
+      <ul class="gnb">
+        <li><a href="#">ABOUT</a></li>
+        <li><a href="#">NEWS</a></li>
+        <li><a href="#">PORTFOLIO</a></li>
+        <li><a href="#">BOARD</a></li>
+        <li><a href="#">ALBUM</a></li>
+        <li><a href="#">CONTECT</a></li>
+      </ul>
+    </div>
+  </nav>
+</body>
+
+</html>
